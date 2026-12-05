@@ -13,24 +13,12 @@ Hi!  I am Elowen (She/her), and I am in the MSPPM program. Dataviz appeals to me
 
 # Portfolio
 
-## Class
-
-<div class='tableauPlaceholder' id='viz1793913483877' style='position: relative'><noscript><a href='#'><img alt='Sheet 2 ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;D8&#47;D8N5FXPCG&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='path' value='shared&#47;D8N5FXPCG' /> <param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;D8&#47;D8N5FXPCG&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /><param name='filter' value='publish=yes' /></object></div> 
-<script type='text/javascript'> 
-  var divElement = document.getElementById('viz1793913483877'); 
-  var vizElement = divElement.getElementsByTagName('object')[0]; 
-  vizElement.style.width='100%';vizElement.style.height=(divElement.offsetWidth*0.75)+'px'; 
-  var scriptElement = document.createElement('script'); 
-  scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js'; 
-  vizElement.parentNode.insertBefore(scriptElement, vizElement);
-</script>
-
 ## Assignment: [Visualizing Government Debt](visualizing-government-debt)
 
 ## Assignment 3&4: [Critique by Design](critique-by-design)
 
 ## Final project
-Here it might be helpful to include a high-level description of your final project. 
+Air Travel and Mobility is an interactive data story about what happens when U.S. airlines mishandle passengers’ wheelchairs and scooters. A delayed or damaged device can leave a passenger unable to continue their trip independently. Using federal data from 2019 to 2025, the story shows that the reported mishandling rate declined and that progress varied across airlines. In every year studied, the rate for mobility devices was more than twice the rate for checked baggage. The story ends by asking airline ground operations managers to review how devices are handled from handoff to return and act on recurring problems.
 [Part I](final-project-part-one)
 [Part II](final-project-part-two)
 [Part III](final-project-part-three)
